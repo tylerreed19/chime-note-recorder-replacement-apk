@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "name": "Overview",
+      "category": "General",
+      "description": "Fast recap with important points.",
+      "author": "Note Sync",
+      "prompt": "Fast recap with important points. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Overview",
+          "kind": "overview"
+        },
+        {
+          "title": "Key takeaways",
+          "kind": "detail"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Detailed summary",
+      "category": "General",
+      "description": "A longer, structured account with context and follow-ups.",
+      "author": "Note Sync",
+      "prompt": "A longer, structured account with context and follow-ups. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Context",
+          "kind": "overview"
+        },
+        {
+          "title": "Discussion details",
+          "kind": "detail"
+        },
+        {
+          "title": "Decisions",
+          "kind": "decision"
+        },
+        {
+          "title": "Risks and concerns",
+          "kind": "risk"
+        },
+        {
+          "title": "Open questions",
+          "kind": "question"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Executive brief",
+      "category": "General",
+      "description": "A concise update for a decision-maker.",
+      "author": "Note Sync",
+      "prompt": "A concise update for a decision-maker. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Bottom line",
+          "kind": "overview"
+        },
+        {
+          "title": "Business impact",
+          "kind": "metric"
+        },
+        {
+          "title": "Key decisions",
+          "kind": "decision"
+        },
+        {
+          "title": "Risks",
+          "kind": "risk"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Action items",
+      "category": "General",
+      "description": "Tasks, owners, deadlines, and dependencies stated in the recording.",
+      "author": "Note Sync",
+      "prompt": "Tasks, owners, deadlines, and dependencies stated in the recording. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Actions",
+          "kind": "action"
+        },
+        {
+          "title": "Dates and deadlines",
+          "kind": "date"
+        },
+        {
+          "title": "Blockers",
+          "kind": "risk"
+        },
+        {
+          "title": "Open questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Decision log",
+      "category": "General",
+      "description": "Decisions with their stated rationale and unresolved items.",
+      "author": "Note Sync",
+      "prompt": "Decisions with their stated rationale and unresolved items. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Decisions",
+          "kind": "decision"
+        },
+        {
+          "title": "Rationale",
+          "kind": "detail"
+        },
+        {
+          "title": "Open decisions",
+          "kind": "question"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Meeting minutes",
+      "category": "Meetings",
+      "description": "Discussion, decisions, action items, and follow-up.",
+      "author": "Note Sync",
+      "prompt": "Discussion, decisions, action items, and follow-up. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Meeting context",
+          "kind": "overview"
+        },
+        {
+          "title": "Attendees if stated",
+          "kind": "people"
+        },
+        {
+          "title": "Agenda and discussion",
+          "kind": "detail"
+        },
+        {
+          "title": "Decisions",
+          "kind": "decision"
+        },
+        {
+          "title": "Action items",
+          "kind": "action"
+        },
+        {
+          "title": "Dates and follow-up",
+          "kind": "date"
+        },
+        {
+          "title": "Open items",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Project status",
+      "category": "Meetings",
+      "description": "Progress, blockers, milestones, and what comes next.",
+      "author": "Note Sync",
+      "prompt": "Progress, blockers, milestones, and what comes next. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Project update",
+          "kind": "overview"
+        },
+        {
+          "title": "Progress and metrics",
+          "kind": "metric"
+        },
+        {
+          "title": "Blockers and risks",
+          "kind": "risk"
+        },
+        {
+          "title": "Milestones",
+          "kind": "date"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Daily stand-up",
+      "category": "Meetings",
+      "description": "Progress, plans, and blockers from a team check-in.",
+      "author": "Note Sync",
+      "prompt": "Progress, plans, and blockers from a team check-in. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Progress",
+          "kind": "detail"
+        },
+        {
+          "title": "Plans",
+          "kind": "action"
+        },
+        {
+          "title": "Blockers",
+          "kind": "risk"
+        }
+      ]
+    },
+    {
+      "name": "1:1 notes",
+      "category": "Meetings",
+      "description": "Topics discussed, commitments, and follow-up.",
+      "author": "Note Sync",
+      "prompt": "Topics discussed, commitments, and follow-up. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Topics discussed",
+          "kind": "detail"
+        },
+        {
+          "title": "Questions and feedback",
+          "kind": "question"
+        },
+        {
+          "title": "Commitments",
+          "kind": "action"
+        },
+        {
+          "title": "Follow-up dates",
+          "kind": "date"
+        }
+      ]
+    },
+    {
+      "name": "Retrospective",
+      "category": "Meetings",
+      "description": "What worked, what was difficult, and improvements.",
+      "author": "Note Sync",
+      "prompt": "What worked, what was difficult, and improvements. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "What worked",
+          "kind": "positive"
+        },
+        {
+          "title": "What was difficult",
+          "kind": "risk"
+        },
+        {
+          "title": "Ideas",
+          "kind": "detail"
+        },
+        {
+          "title": "Improvements",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Incident review",
+      "category": "Meetings",
+      "description": "Incident context, impact, sequence of events, and follow-up.",
+      "author": "Note Sync",
+      "prompt": "Incident context, impact, sequence of events, and follow-up. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Incident overview",
+          "kind": "overview"
+        },
+        {
+          "title": "Timeline",
+          "kind": "timeline"
+        },
+        {
+          "title": "Impact",
+          "kind": "metric"
+        },
+        {
+          "title": "Causes and contributing factors",
+          "kind": "detail"
+        },
+        {
+          "title": "Follow-up actions",
+          "kind": "action"
+        },
+        {
+          "title": "Open questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Phone call recap",
+      "category": "Conversations",
+      "description": "Capture the reason for a call, commitments, and follow-up.",
+      "author": "Note Sync",
+      "prompt": "Capture the reason for a call, commitments, and follow-up. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Reason for the call",
+          "kind": "overview"
+        },
+        {
+          "title": "Who said what",
+          "kind": "people"
+        },
+        {
+          "title": "Key points",
+          "kind": "detail"
+        },
+        {
+          "title": "Commitments",
+          "kind": "action"
+        },
+        {
+          "title": "Dates",
+          "kind": "date"
+        },
+        {
+          "title": "Follow-up questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Interview notes",
+      "category": "Conversations",
+      "description": "Preserve interview questions, themes, and useful quotes.",
+      "author": "Note Sync",
+      "prompt": "Preserve interview questions, themes, and useful quotes. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Context",
+          "kind": "overview"
+        },
+        {
+          "title": "Interview questions",
+          "kind": "question"
+        },
+        {
+          "title": "Responses and themes",
+          "kind": "detail"
+        },
+        {
+          "title": "Notable quotes",
+          "kind": "quote"
+        },
+        {
+          "title": "Follow-up",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Customer discovery",
+      "category": "Conversations",
+      "description": "Document needs, pain points, requirements, and next steps.",
+      "author": "Note Sync",
+      "prompt": "Document needs, pain points, requirements, and next steps. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Customer context",
+          "kind": "overview"
+        },
+        {
+          "title": "Needs and pain points",
+          "kind": "risk"
+        },
+        {
+          "title": "Requirements",
+          "kind": "detail"
+        },
+        {
+          "title": "Customer quotes",
+          "kind": "quote"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Sales call",
+      "category": "Conversations",
+      "description": "Capture goals, objections, buying signals, and next actions.",
+      "author": "Note Sync",
+      "prompt": "Capture goals, objections, buying signals, and next actions. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Call context",
+          "kind": "overview"
+        },
+        {
+          "title": "Goals and requirements",
+          "kind": "detail"
+        },
+        {
+          "title": "Objections",
+          "kind": "risk"
+        },
+        {
+          "title": "Metrics and budget",
+          "kind": "metric"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Support handoff",
+      "category": "Conversations",
+      "description": "Summarize a problem for the teammate taking over.",
+      "author": "Note Sync",
+      "prompt": "Summarize a problem for the teammate taking over. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Reported issue",
+          "kind": "risk"
+        },
+        {
+          "title": "Steps and evidence",
+          "kind": "detail"
+        },
+        {
+          "title": "What was tried",
+          "kind": "timeline"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        },
+        {
+          "title": "Open questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Lecture notes",
+      "category": "Learning",
+      "description": "Create study notes with concepts, examples, and questions.",
+      "author": "Note Sync",
+      "prompt": "Create study notes with concepts, examples, and questions. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Topic overview",
+          "kind": "overview"
+        },
+        {
+          "title": "Key concepts",
+          "kind": "detail"
+        },
+        {
+          "title": "Definitions",
+          "kind": "definition"
+        },
+        {
+          "title": "Examples",
+          "kind": "example"
+        },
+        {
+          "title": "Questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Study guide",
+      "category": "Learning",
+      "description": "Capture useful definitions, supporting examples, and review questions.",
+      "author": "Note Sync",
+      "prompt": "Capture useful definitions, supporting examples, and review questions. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Concepts",
+          "kind": "detail"
+        },
+        {
+          "title": "Definitions",
+          "kind": "definition"
+        },
+        {
+          "title": "Examples",
+          "kind": "example"
+        },
+        {
+          "title": "Questions",
+          "kind": "question"
+        },
+        {
+          "title": "Review tasks",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Research notes",
+      "category": "Learning",
+      "description": "Track observations, evidence, uncertainties, and follow-up.",
+      "author": "Note Sync",
+      "prompt": "Track observations, evidence, uncertainties, and follow-up. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Research context",
+          "kind": "overview"
+        },
+        {
+          "title": "Observations",
+          "kind": "detail"
+        },
+        {
+          "title": "Evidence and figures",
+          "kind": "metric"
+        },
+        {
+          "title": "Uncertainties",
+          "kind": "risk"
+        },
+        {
+          "title": "Follow-up questions",
+          "kind": "question"
+        },
+        {
+          "title": "Next steps",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "name": "Brainstorm",
+      "category": "Planning",
+      "description": "Collect ideas, trade-offs, and follow-up experiments.",
+      "author": "Note Sync",
+      "prompt": "Collect ideas, trade-offs, and follow-up experiments. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Brief",
+          "kind": "overview"
+        },
+        {
+          "title": "Ideas",
+          "kind": "detail"
+        },
+        {
+          "title": "Trade-offs",
+          "kind": "risk"
+        },
+        {
+          "title": "Ideas to try",
+          "kind": "action"
+        },
+        {
+          "title": "Open questions",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Personal task list",
+      "category": "Planning",
+      "description": "Find stated tasks, errands, dates, and reminders.",
+      "author": "Note Sync",
+      "prompt": "Find stated tasks, errands, dates, and reminders. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Tasks and errands",
+          "kind": "action"
+        },
+        {
+          "title": "Dates and reminders",
+          "kind": "date"
+        },
+        {
+          "title": "Things to clarify",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "name": "Event planning",
+      "category": "Planning",
+      "description": "Summarize logistics, decisions, and open tasks.",
+      "author": "Note Sync",
+      "prompt": "Summarize logistics, decisions, and open tasks. Use the listed sections and state only details supported by the transcript.",
+      "sections": [
+        {
+          "title": "Event context",
+          "kind": "overview"
+        },
+        {
+          "title": "People and roles",
+          "kind": "people"
+        },
+        {
+          "title": "Timing and milestones",
+          "kind": "date"
+        },
+        {
+          "title": "Budget and capacity",
+          "kind": "metric"
+        },
+        {
+          "title": "Open tasks",
+          "kind": "action"
+        },
+        {
+          "title": "Risks",
+          "kind": "risk"
+        }
+      ]
+    }
+  ]
+}
