@@ -1,47 +1,33 @@
-# Note Sync Community
+# Chime Note Recorder Replacement APK
 
-An independent Android companion for the Chime Note voice recorder. Transfer recordings over Bluetooth, play them in the phone library, and generate transcripts and notes. The recording stays in the app for the full workflow.
+**Does the stock CHIME app get stuck on “Transcoding,” fail to transcribe, or leave you unable to use your recordings?** Note Sync Community gives your Chime Note voice recorder a replacement Android app for Bluetooth downloads, playback, offline transcription, editable speaker labels, and AI summaries.
 
-## Install and try it
+- **Recorder tested:** Chime Note X 64 GB voice recorder, model **OBSL1**, FCC ID **2BFHH-OBSL1**. [Recorder manual](https://manuals.plus/chime/note-x-smart-ai-powered-recorder-and-live-translator-manual)
+- **Stock recorder app:** [CHIME on Google Play](https://play.google.com/store/apps/details?id=com.qiaimunote.record), Android package **com.qiaimunote.record**.
 
-1. In this repository's **Releases** section, open the latest Community preview and download **NoteSync-Community.apk** from its assets.
-2. Install the APK on an ARM Android phone. Close the manufacturer's app and wake the recorder before scanning in **Recorder**.
-3. Pick a short recording. Tap **Preview** to hear up to 15 seconds where supported, or download the recording to your library.
-4. Open the recording and tap **Transcribe** or **Transcribe with speaker labels**. Speaker names can be changed for one turn or throughout the recording.
-5. Tap **Generate AI summary** or **Apply a template**. On a 64-bit ARM phone, the first on-device summary needs a one-time 1.12 GB model download. After setup, transcription and AI summaries can run offline.
-6. **Share text** opens Android's share sheet. Exporting audio or notes creates a file.
+## Install the Community preview
 
-The app includes 22 starter templates such as Meeting Minutes, Detailed Summary and Phone Call Recap. Templates can be imported or exported as JSON. Imported packs carry template definitions only.
+1. Open [GitHub Releases](../../releases) and download **NoteSync-Community.apk**.
+2. Install it on an ARM Android phone. Close the stock CHIME app, wake the recorder, and scan from **Recorder**.
+3. Preview or download a short recording to test your recorder. Choose **Transcribe** or **Transcribe with speaker labels**. You can rename a speaker for one turn or throughout the recording.
+4. Choose **Generate AI summary** or **Apply a template**. The first on-device summary needs a one-time 1.12 GB model download on a 64-bit ARM phone. Processing can run offline after setup.
+5. Use **Share text** for Android’s share sheet, or export audio and notes to files.
 
-## Compatibility and processing
+The app includes 22 templates, including Meeting Minutes, Detailed Summary, and Phone Call Recap. You can also import and export template packs as JSON.
 
-- This is a community preview. The standard Chime Note Bluetooth file-list and transfer path was verified against one recorder. Firmware and hardware variants may behave differently.
-- The Community build handles the Chime-framed Opus format verified on that recorder and standard audio formats Android supports. An unsupported recorder format can still be imported after exporting it as standard audio from the manufacturer's app.
-- Note Sync can save display names for synced recordings. The original recorder files keep their names.
-- Recordings and transcripts stay on the phone by default. The **Processing** menu also offers optional OpenAI processing with your own API key and Windows-based Whisper transcription. The on-phone AI summary model is downloaded separately.
-- This is an independent project with no affiliation with the recorder manufacturer.
+## Compatibility
+
+The Bluetooth transfer and 15-second preview were tested on one OBSL1 recorder. Firmware and hardware variants may behave differently. Note Sync can rename recordings in its own list. The original recorder files keep their names. Recordings and transcripts stay on the phone by default. OpenAI processing and a Windows Whisper transcription backend are optional. This is an independent project with no affiliation with the recorder manufacturer.
 
 ## Build on Windows
 
-Install JDK 21, Python 3.10 or later, Android SDK Platform 35, Android Build Tools 36.0.0, and PowerShell 7. Set JAVA_HOME and ANDROID_HOME to your JDK and Android SDK locations. Android Studio's SDK Manager can install the SDK components.
-
-Run these commands from the repository directory.
+Install JDK 21, Python 3.10+, Android SDK Platform 35, Android Build Tools 36.0.0, and PowerShell 7. Set JAVA_HOME and ANDROID_HOME. From the source folder run:
 
 ~~~powershell
 ./prepare-dependencies.ps1
 ./build.ps1
 ~~~
 
-The dependency script checks SHA-256 hashes against the pinned manifest. The default build produces an unsigned APK in the dist directory. To sign it, create a local Android keystore, then pass its path and alias using the build script's -Keystore and -KeyAlias options. Keep the signing key outside the repository. A release already signed with one key must continue to use that key for Android to accept in-place updates.
+The dependency script checks SHA-256 hashes against its manifest. The default build produces an unsigned APK in the dist directory. To sign it, pass a local Android keystore with the build script's -Keystore and -KeyAlias options. Keep the signing key private and reuse it for updates. The optional Windows backend requires ADB and a locally cached faster-whisper model. Third-party notices are included in the APK under assets/licenses.
 
-Platform Tools and Python faster-whisper are additionally needed for the optional Windows processing backend. Its start script requires ADB and a local cached Whisper model. The phone and OpenAI processing options work independently of that backend.
-
-Third-party components include sherpa-onnx, Whisper, Silero VAD, pyannote segmentation, NVIDIA TitaNet-S, ONNX Runtime, Kotlin, llama.cpp, and the separately downloaded Qwen2.5 model. Their notices are available under assets/licenses inside the APK.
-
-- [Android SDK Manager](https://developer.android.com/studio/intro/update#sdk-manager)
-- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
-- [llama.cpp Android runtime](https://github.com/ggml-org/llama.cpp/releases/tag/b13171)
-- [Qwen2.5 summary model](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF)
-
-When reporting a bug, include the recorder model, Android version, and which step failed. A description is sufficient. Share sample audio only if you intend it to be public.
-
+When reporting a bug, include the recorder model, Android version, and which step failed. A description is sufficient.
