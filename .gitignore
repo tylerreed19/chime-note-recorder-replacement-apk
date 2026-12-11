@@ -1,0 +1,14 @@
+.deps/
+build/
+dist/
+*.apk
+*.idsig
+*.p12
+*.keystore
+*.jks
+*.gguf
+*.wav
+*.ogg
+*.opus
+.env*
+__pycache__/
